@@ -1,0 +1,7 @@
+sample_id	condition	replicate	fastq_prefix
+GV1	CCNT1_Pos	1	SBjbc53_GV1
+GV3	CCNT1_Pos	2	SBjbc53_GV3
+GV5	CCNT1_Pos	3	SBjbc53_GV5
+GV2	CCNT1_Neg	1	SBjbc53_GV2
+GV4	CCNT1_Neg	2	SBjbc53_GV4
+GV6	CCNT1_Neg	3	SBjbc53_GV6

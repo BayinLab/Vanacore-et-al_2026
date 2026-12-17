@@ -1,0 +1,15 @@
+data/
+reference/
+results/
+logs/
+*.bam
+*.bai
+*.fastq.gz
+*.bw
+*.mat.gz
+*.rds
+*.sw?
+._*
+.DS_Store
+.Rhistory
+.RData
